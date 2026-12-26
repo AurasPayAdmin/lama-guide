@@ -77,6 +77,10 @@ Open Lama in Salla’s theme editor. Start with Cherry, Sage or Amber, or choose
 
 ## منتجات المثال | Demo catalogue
 
+تضم معاينة متجر لمى على سلة أربع قطع مكياج من LAMA-05 إلى LAMA-08 وأربع عبوات سفر من زيت الشفاه بحجم ٣ مل وسعر ٥٩ ريالًا للعبوة. رموز السفر من LAMA-MINI-01 إلى LAMA-MINI-04. في المثال، درجة الكاكاو نافدة وأحمر الشفاه عليه تخفيض. الجدول أدناه اقتراح لمجموعة موسّعة بأحجام أخرى.
+
+The Salla preview features LAMA-05 to LAMA-08 and four 3 ml travel oils at SAR 59 each, LAMA-MINI-01 to LAMA-MINI-04. Cocoa is sold out and Velvet Lipstick is on sale. The table below illustrates an expanded range with full-size products.
+
 الأسعار التجريبية بالريال السعودي. استخدم رموز المنتجات أدناه للمطابقة فقط، واختر منتجات متجرك الفعلية من محرر الثيم.
 
 Demo prices are in SAR. These SKUs identify the example products. Choose your own products in the editor.
