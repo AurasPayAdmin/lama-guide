@@ -43,6 +43,10 @@
 - **الإطلالة** تربط حتى ثلاث نقاط في صورة واحدة بالمنتجات. تُقاس النسب من يسار الصورة ومن أعلاها حتى في الواجهة العربية. في صورة المثال ضع الماسكارا عند 86% من اليسار و36% من الأعلى، والبلاشر عند 29% و49%، والزيت الكرزي عند 71% و68%. عدّل المواضع عند تغيير الصورة.
 - **دليل الروتين** يتيح اختيار حتى ثلاث قطع متاحة من منتجات الواجهة، ثم فتح تفاصيل كل قطعة ومراجعة خياراتها.
 
+## عدّاد العروض
+
+من تفاصيل المنتج المتقدمة في سلة، اضبط سعر التخفيض وتاريخ بدايته وتاريخ نهايته. أضف المنتج إلى «منتجات الواجهة» إذا أردت ظهوره في الرئيسية. عند توفر القطعة ووجود تخفيض فعّال وتاريخ انتهاء من سلة، يظهر العدّاد على البطاقة في الرئيسية وفي صفحة المنتج. يختفي عند انتهاء الموعد. لا تحتاج إلى إدخال التاريخ في الثيم.
+
 ## واتساب واللغات والعملات
 
 فعّل **عرض زر واتساب** واترك الرقم فارغًا لاستخدام رقم واتساب المسجل في متجرك، أو أدخل رقمًا مخصّصًا بمفتاح الدولة. خصّص رسالة بدء المحادثة. من صفحة المنتج، تتضمن الرسالة اسم المنتج ورابطه متى توفّرا. إذا اختفى الزر، تأكد من صحة الرقم المخصّص أو امسحه لاستخدام رقم المتجر.
@@ -70,6 +74,8 @@ Open Lama in Salla’s theme editor. Start with Cherry, Sage or Amber, or choose
 **Home sections.** Choose which section follows the cover and hide sections individually. Select up to eight products, with four in the first tab and the rest in the second. An empty selection uses the latest available products. The beauty bag lets visitors shortlist up to three available items and open their details.
 
 **Shop the look.** Place up to three product links on a photo. Coordinates always run from the left and top, including in Arabic. The demo uses mascara at 86% and 36%, blush at 29% and 49%, and Cherry lip oil at 71% and 68%. Reposition each point when changing the photo.
+
+**Timed promotions.** In the product’s advanced details in Salla, set its sale price, start date and end date. Include the product in the home selection to show it there. The timer uses Salla’s own end date on available discounted products, both in the home selection and on the product page. It disappears at expiry.
 
 **Contact and localisation.** Enable WhatsApp and leave the override blank to use the store’s WhatsApp number, or supply an international number. An invalid override hides the button. Product enquiries include the available product name and link. Enable your languages and currencies in Salla and translate both catalogue and theme copy.
 
