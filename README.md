@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# لَمَى لمتاجر التجميل على سلة
+# لَمَى أوراس لمتاجر التجميل على سلة
 
 [English guide](#english) · [صور المنتجات والدرجات](media/)
 
@@ -15,7 +15,7 @@
 
 ## ابدأ بهوية متجرك
 
-1. افتح تخصيص ثيم **لمى** في سلة. من **نقطة البداية** اختر «كرز» لمظهر عصري، أو «مريمية» لمظهر بسيط، أو «عنبر» لمظهر كلاسيكي.
+1. افتح تخصيص ثيم **لمى أوراس** في سلة. من **نقطة البداية** اختر «كرز» لمظهر عصري، أو «مريمية» لمظهر بسيط، أو «عنبر» لمظهر كلاسيكي.
 2. لتحديد الألوان بنفسك اختر **ألوان متجري**. اضبط لون الهوية وخلفية الصفحة ونمط الخط وحواف الأزرار والصور. لإبقاء خلفية الغلاف ثابتة عند تبديل اللون، أوقف **اشتقاق خلفية الغلاف من لون الدرجة** واختر خلفية الغلاف والإطلالة.
 3. استخدم شعار المتجر، أو فعّل **استخدام الاسم المكتوب بدل شعار المتجر** واكتب الاسم كما تريد عرضه.
 4. اكتب عنوانًا قصيرًا ووصفًا للمنتج الرئيسي ونصًا واضحًا لزر التسوّق. أضف شريط الإعلان إذا كان لديك عرض ساري المفعول.
@@ -65,9 +65,9 @@
 
 <a id="english"></a>
 
-## Lama merchant guide
+## Lama Auras merchant guide
 
-Open Lama in Salla’s theme editor. Start with Cherry, Sage or Amber, or choose **ألوان متجري** for custom colours, typography and corner shapes. To keep a fixed cover background, disable automatic shade-based backgrounds. Use the store logo or enter a wordmark. Add a short headline, description and shopping button in each language.
+Open Lama Auras in Salla’s theme editor. Start with Cherry, Sage or Amber, or choose **ألوان متجري** for custom colours, typography and corner shapes. To keep a fixed cover background, disable automatic shade-based backgrounds. Use the store logo or enter a wordmark. Add a short headline, description and shopping button in each language.
 
 **Shade comparison.** Link each of the four slots to a visible product. Enter both shade names, choose the colour and add a centred pack photo. A complete set of horizontal lip photos enables on-lip comparison. A partial set retains pack comparison. Linked photos can also be enlarged below the product price. Multiple shades can point to one product. Photos are visual references only. Configure every purchasable colour and size in Salla’s product options.
 
